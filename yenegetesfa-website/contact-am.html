@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>አግኙን | የነገ ተስፋ</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index-am.html" class="logo">
+      <div class="logo-icon"><img src="images/yenege-tesfa-logo.jpg" alt="YT"></div>
+      <span>Yenege Tesfa</span>
+    </a>
+    <div class="nav-links">
+      <a href="index-am.html">መነሻ</a>
+      <a href="about-am.html">ስለ እኛ</a>
+      <a href="programs-am.html">ፕሮግራሞች</a>
+      <a href="donate-am.html">ይለግሱ</a>
+      <a href="volunteer-am.html">ይሳተፉ</a>
+      <a href="contact-am.html" class="active">አግኙን</a>
+    </div>
+    <div class="nav-actions">
+      <a href="contact.html" class="lang-btn">English</a>
+      <a href="donate-am.html" class="btn btn-primary btn-sm">ይለግሱ</a>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menu">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobileMenu()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index-am.html">መነሻ</a>
+  <a href="about-am.html">ስለ እኛ</a>
+  <a href="programs-am.html">ፕሮግራሞች</a>
+  <a href="donate-am.html">ይለግሱ</a>
+  <a href="volunteer-am.html">ይሳተፉ</a>
+  <a href="contact-am.html">አግኙን</a>
+</div>
+
+<header class="page-header">
+  <h1>አግኙን</h1>
+  <p>ከእርስዎ መስማት እንወዳለን። ለድጋፍ፣ ለፈቃደኝነት፣ ለትብብር፣ ወይም ለማንኛውም ጥያቄ ያግኙን።</p>
+</header>
+
+<section class="content-section">
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>አግኙን</h3>
+      <p>📍 Kebele 03, Gondar, Ethiopia</p>
+      <p>📧 <a href="mailto:info@yenegetesfa.org">info@yenegetesfa.org</a></p>
+      <p>📧 <a href="mailto:nigisti@yenegetesfa.org">nigisti@yenegetesfa.org</a></p>
+      <p>📞 <a href="tel:+251581110134">+251 58 111 01 34</a></p>
+      <p>📱 <a href="tel:+251918774745">+251 91 877 4745</a></p>
+
+      <div style="margin-top:32px;padding:24px;background:var(--cream);border-radius:var(--radius);border-left:4px solid var(--primary)">
+        <h4 style="color:var(--primary-dark);margin-bottom:8px;font-size:1rem">ለፈቃደኝነት ጥያቄዎች</h4>
+        <p style="margin:0;font-size:0.95rem;color:var(--text-secondary)">Nigisti Gebresilassie — <a href="mailto:nigisti@yenegetesfa.org">nigisti@yenegetesfa.org</a></p>
+      </div>
+
+      <div style="margin-top:16px;padding:24px;background:var(--cream);border-radius:var(--radius);border-left:4px solid var(--accent)">
+        <h4 style="color:var(--primary-dark);margin-bottom:8px;font-size:1rem">ለድጋፍ ጥያቄዎች</h4>
+        <p style="margin:0;font-size:0.95rem;color:var(--text-secondary)">General Inquiries — <a href="mailto:info@yenegetesfa.org">info@yenegetesfa.org</a></p>
+      </div>
+
+      <div style="margin-top:24px">
+        <h4 style="color:var(--primary-dark);margin-bottom:12px;font-size:1rem">ተከተሉን</h4>
+        <div class="social-links" style="justify-content:flex-start">
+          <a href="https://www.facebook.com/YenegeTesfa/" target="_blank" style="background:var(--primary);color:white">f</a>
+          <a href="https://twitter.com/YenegeTesfa" target="_blank" style="background:var(--primary);color:white">𝕏</a>
+          <a href="mailto:info@yenegetesfa.org" style="background:var(--primary);color:white">@</a>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h3>መልእክት ይላኩ</h3>
+      <form id="contactForm" style="margin-top:20px">
+        <div class="form-group">
+          <label>ስምዎ</label>
+          <input type="text" required>
+        </div>
+        <div class="form-group">
+          <label>ኢሜይል አድራሻ</label>
+          <input type="email" required>
+        </div>
+        <div class="form-group">
+          <label>ርዕሰ ጉዳይ</label>
+          <select required>
+            <option value="">ርዕሰ ጉዳይ ይምረጡ...</option>
+            <option value="donation">የድጋፍ ጥያቄ</option>
+            <option value="volunteer">ፈቃደኝነት</option>
+            <option value="partnership">ትብብር</option>
+            <option value="other">ሌላ</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>መልእክትዎ</label>
+          <textarea required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">መልእክት ይላኩ</button>
+      </form>
+    </div>
+  </div>
+
+  <div style="margin-top:48px;padding:32px;background:var(--cream);border-radius:var(--radius);text-align:center">
+    <h3 style="color:var(--primary-dark);margin-bottom:12px">የእኛ አጋሮች</h3>
+    <p style="color:var(--text-secondary);max-width:600px;margin:0 auto 20px">ስራችንን ሊያስችሉን ላሉት ዓለም አቀፍ አጋሮቻችን አመሰግናለን።</p>
+    <div class="partners-grid" style="justify-content:center">
+      <span class="partner-tag">Ethiopiaid Australia</span>
+      <span class="partner-tag">Mobile School Belgium</span>
+      <span class="partner-tag">Full-Circle Learning USA</span>
+      <span class="partner-tag">Kulczyk Foundation Poland</span>
+      <span class="partner-tag">vzw Nosissa</span>
+      <span class="partner-tag">Caprioolkinderen</span>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index-am.html" class="logo" style="color:white">
+        <div class="logo-icon" style="background:var(--accent);overflow:hidden">
+          <img src="images/yenege-tesfa-logo.jpg" alt="YT" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <span>Yenege Tesfa</span>
+      </a>
+      <p>ከ2002 ዓ.ም ጀምሮ በጎንደር፣ ኢትዮጵያ የቤት አልባ እና ተጋላጭ ህጻናትን በቤት፣ ትምህርት፣ የጤና አገልግሎት እና ብሩህ የወደፊት ጊዜ በመስጠት ድጋፍ የምናደርግ ድርጅት ነን።</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/YenegeTesfa/" target="_blank">f</a>
+        <a href="https://twitter.com/YenegeTesfa" target="_blank">𝕏</a>
+        <a href="mailto:info@yenegetesfa.org">@</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>ፈጣን ማገናኛዎች</h4>
+      <ul>
+        <li><a href="about-am.html">ስለ እኛ</a></li>
+        <li><a href="programs-am.html">የእኛ ፕሮግራሞች</a></li>
+        <li><a href="donate-am.html">ይለግሱ</a></li>
+        <li><a href="volunteer-am.html">ይሳተፉ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>ፕሮግራሞች</h4>
+      <ul>
+        <li><a href="programs-am.html">የነገ ቤት</a></li>
+        <li><a href="programs-am.html">ትምህርት</a></li>
+        <li><a href="programs-am.html">የህክምና ድጋፍ</a></li>
+        <li><a href="programs-am.html">ገቢ ማስገኛ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>አግኙን</h4>
+      <ul>
+        <li>Kebele 03, Gondar, Ethiopia</li>
+        <li><a href="mailto:info@yenegetesfa.org">info@yenegetesfa.org</a></li>
+        <li><a href="mailto:nigisti@yenegetesfa.org">nigisti@yenegetesfa.org</a></li>
+        <li><a href="tel:+251581110134">+251 58 111 01 34</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 የነገ ተስፋ ውህድ ልማት ሰብዓዊ ድርጅት። ሁሉም መብቶች የተጠበቁ ናቸው። የተመዘገበ ቻርቲ ቁጥር 1693 / 0513።</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

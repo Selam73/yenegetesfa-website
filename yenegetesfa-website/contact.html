@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Yenege Tesfa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <div class="logo-icon"><img src="images/yenege-tesfa-logo.jpg" alt="YT"></div>
+      <span>Yenege Tesfa</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="programs.html">Programs</a>
+      <a href="donate.html">Donate</a>
+      <a href="volunteer.html">Volunteer</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a href="contact-am.html" class="lang-btn">አማርኛ</a>
+      <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menu">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobileMenu()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="programs.html">Programs</a>
+  <a href="donate.html">Donate</a>
+  <a href="volunteer.html">Volunteer</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<header class="page-header">
+  <h1>Contact Us</h1>
+  <p>We would love to hear from you. Reach out for donations, volunteering, partnerships, or any questions.</p>
+</header>
+
+<section class="content-section">
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Get in Touch</h3>
+      <p>📍 Kebele 03, Gondar, Ethiopia</p>
+      <p>📧 <a href="mailto:info@yenegetesfa.org">info@yenegetesfa.org</a></p>
+      <p>📧 <a href="mailto:nigisti@yenegetesfa.org">nigisti@yenegetesfa.org</a></p>
+      <p>📞 <a href="tel:+251581110134">+251 58 111 01 34</a></p>
+      <p>📱 <a href="tel:+251918774745">+251 91 877 4745</a></p>
+
+      <div style="margin-top:32px;padding:24px;background:var(--cream);border-radius:var(--radius);border-left:4px solid var(--primary)">
+        <h4 style="color:var(--primary-dark);margin-bottom:8px;font-size:1rem">For Volunteering Inquiries</h4>
+        <p style="margin:0;font-size:0.95rem;color:var(--text-secondary)">Nigisti Gebresilassie — <a href="mailto:nigisti@yenegetesfa.org">nigisti@yenegetesfa.org</a></p>
+      </div>
+
+      <div style="margin-top:16px;padding:24px;background:var(--cream);border-radius:var(--radius);border-left:4px solid var(--accent)">
+        <h4 style="color:var(--primary-dark);margin-bottom:8px;font-size:1rem">For Donation Questions</h4>
+        <p style="margin:0;font-size:0.95rem;color:var(--text-secondary)">General Inquiries — <a href="mailto:info@yenegetesfa.org">info@yenegetesfa.org</a></p>
+      </div>
+
+      <div style="margin-top:24px">
+        <h4 style="color:var(--primary-dark);margin-bottom:12px;font-size:1rem">Follow Us</h4>
+        <div class="social-links" style="justify-content:flex-start">
+          <a href="https://www.facebook.com/YenegeTesfa/" target="_blank" style="background:var(--primary);color:white">f</a>
+          <a href="https://twitter.com/YenegeTesfa" target="_blank" style="background:var(--primary);color:white">𝕏</a>
+          <a href="mailto:info@yenegetesfa.org" style="background:var(--primary);color:white">@</a>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h3>Send a Message</h3>
+      <form id="contactForm" style="margin-top:20px">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" required>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <select required>
+            <option value="">Select a topic...</option>
+            <option value="donation">Donation Inquiry</option>
+            <option value="volunteer">Volunteering</option>
+            <option value="partnership">Partnership</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Your Message</label>
+          <textarea required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <div style="margin-top:48px;padding:32px;background:var(--cream);border-radius:var(--radius);text-align:center">
+    <h3 style="color:var(--primary-dark);margin-bottom:12px">Our Partners</h3>
+    <p style="color:var(--text-secondary);max-width:600px;margin:0 auto 20px">We are grateful for the support of our international partners who make our work possible.</p>
+    <div class="partners-grid" style="justify-content:center">
+      <span class="partner-tag">Ethiopiaid Australia</span>
+      <span class="partner-tag">Mobile School Belgium</span>
+      <span class="partner-tag">Full-Circle Learning USA</span>
+      <span class="partner-tag">Kulczyk Foundation Poland</span>
+      <span class="partner-tag">vzw Nosissa</span>
+      <span class="partner-tag">Caprioolkinderen</span>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo" style="color:white">
+        <div class="logo-icon" style="background:var(--accent);overflow:hidden">
+          <img src="images/yenege-tesfa-logo.jpg" alt="YT" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <span>Yenege Tesfa</span>
+      </a>
+      <p>Providing orphans and vulnerable children in Gondar, Ethiopia with homes, education, healthcare, and a bright future since 2002.</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/YenegeTesfa/" target="_blank">f</a>
+        <a href="https://twitter.com/YenegeTesfa" target="_blank">𝕏</a>
+        <a href="mailto:info@yenegetesfa.org">@</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="programs.html">Our Programs</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Programs</h4>
+      <ul>
+        <li><a href="programs.html">Home for Tomorrow</a></li>
+        <li><a href="programs.html">Education</a></li>
+        <li><a href="programs.html">Medical Support</a></li>
+        <li><a href="programs.html">Income Generation</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>Kebele 03, Gondar, Ethiopia</li>
+        <li><a href="mailto:info@yenegetesfa.org">info@yenegetesfa.org</a></li>
+        <li><a href="mailto:nigisti@yenegetesfa.org">nigisti@yenegetesfa.org</a></li>
+        <li><a href="tel:+251581110134">+251 58 111 01 34</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Yenege Tesfa Integrated Development Humanitarian Organization. All rights reserved. Registered Charity No. 1693 / 0513.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
